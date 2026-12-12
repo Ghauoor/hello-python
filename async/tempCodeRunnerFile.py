@@ -1,0 +1,1 @@
+print(animal[2:10:2]
